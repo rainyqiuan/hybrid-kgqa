@@ -1,0 +1,110 @@
+{
+ "directed_by": [
+  "who directed the movie",
+  "the director of the film",
+  "films directed by",
+  "director of the movie",
+  "movie directed by",
+  "who is the director",
+  "directed by which director",
+  "which movies did they direct",
+  "director of this film",
+  "movie directed by this person"
+ ],
+ "starred_actors": [
+  "actors in the movie",
+  "movie stars",
+  "who starred in the film",
+  "the actors of the movie",
+  "movies the actor was in",
+  "actor's filmography",
+  "films featuring the actor",
+  "actor associated with the movie",
+  "movie cast members",
+  "which movies did the actor star in"
+ ],
+ "written_by": [
+  "who wrote the movie",
+  "the writer of the film",
+  "movies written by",
+  "who is the writer of",
+  "films written by the person",
+  "the writer of the movie",
+  "which movies were written by",
+  "writer of the film",
+  "movies written by the writer",
+  "who wrote this film"
+ ],
+ "has_genre": [
+  "what genre is the movie",
+  "the genre of the movie",
+  "which genre does the movie belong to",
+  "movie's genre",
+  "genres of the movie",
+  "what genre category is the movie in",
+  "the movie's genre type",
+  "movie genre classification",
+  "what genre is this film",
+  "the genre of the film"
+ ],
+ "in_language": [
+  "what language is the movie in",
+  "the language of the movie",
+  "which language was the movie filmed in",
+  "language of the film",
+  "the original language of the movie",
+  "in what language is the movie",
+  "movie's language",
+  "language used in the movie",
+  "what language does the movie use",
+  "the language of the film"
+ ],
+ "release_year": [
+  "when was the movie released",
+  "the release year of the movie",
+  "in what year was the movie released",
+  "movie release year",
+  "what year was the movie released",
+  "the year the movie came out",
+  "when did the movie come out",
+  "the release date year of the movie",
+  "what year was the movie released in",
+  "the movie's release year"
+ ],
+ "has_tags": [
+  "what are the tags of the movie",
+  "which movies have the tag",
+  "tags associated with the movie",
+  "movies tagged with",
+  "what tags does the movie have",
+  "tag related to the movie",
+  "movies with the tag",
+  "tag associated with the movie",
+  "what movies are tagged with",
+  "tags for the movie"
+ ],
+ "has_imdb_rating": [
+  "what is the IMDb rating of the movie",
+  "the IMDb rating for the film",
+  "movie's IMDb rating",
+  "IMDb rating of the movie",
+  "what is the movie's IMDb rating",
+  "the IMDb rating of the film",
+  "which movie has this IMDb rating",
+  "movie with IMDb rating",
+  "IMDb rating for the movie",
+  "what is the film's IMDb rating"
+ ],
+ "has_imdb_votes": [
+  "how many imdb votes does the movie have",
+  "imdb votes for the film",
+  "what is the imdb vote count of the movie",
+  "imdb votes of the movie",
+  "the imdb vote total for the film",
+  "imdb votes for this movie",
+  "movie's imdb vote count",
+  "imdb votes received by the movie",
+  "what are the imdb votes for the movie",
+  "imdb votes of the film"
+ ]
+}

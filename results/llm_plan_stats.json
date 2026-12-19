@@ -1,0 +1,29 @@
+{
+ "summary": {
+  "n": 752,
+  "valid": 751,
+  "valid_rate": 0.9987,
+  "avg_latency_ms": 2902.4,
+  "model": "qwen3:8b"
+ },
+ "per_hop": {
+  "1": {
+   "n": 254,
+   "valid": 254,
+   "valid_rate": 1.0,
+   "avg_latency_ms": 2788.8
+  },
+  "2": {
+   "n": 250,
+   "valid": 250,
+   "valid_rate": 1.0,
+   "avg_latency_ms": 2552.2
+  },
+  "3": {
+   "n": 248,
+   "valid": 247,
+   "valid_rate": 0.996,
+   "avg_latency_ms": 3371.8
+  }
+ }
+}

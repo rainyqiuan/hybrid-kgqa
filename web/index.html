@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HybridPath-KGQA · 知识图谱多跳问答混合推理系统</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M8 20l5-7 4 4 7-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-mark">
+        <svg viewBox="0 0 40 40" width="36" height="36"><circle cx="9" cy="20" r="5" fill="#0f766e"/><circle cx="31" cy="9" r="4" fill="#d97706"/><circle cx="31" cy="31" r="4" fill="#2563eb"/><path d="M13 18L27 10M13 22L27 29" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3"/></svg>
+      </div>
+      <div>
+        <div class="brand-title">HybridPath<span>-KGQA</span></div>
+        <div class="brand-sub">A*/MCTS · 遗传算法优化 · 大模型语义引导的多跳推理框架</div>
+      </div>
+    </div>
+    <div class="top-status">
+      <span class="pill pill-ok" id="statusPill">系统初始化中…</span>
+      <span class="pill" id="kbPill">MetaQA KG</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ============ Query panel ============ -->
+    <section class="panel query-panel">
+      <div class="panel-head">
+        <div>
+          <div class="eyebrow">RESEARCH DEMO · QUESTION ANSWERING OVER KNOWLEDGE GRAPHS</div>
+          <h1>让回答建立在可验证的推理路径上</h1>
+        </div>
+        <div class="model-tags">
+          <span class="tag">Qwen3-8B</span>
+          <span class="tag">qwen3-embedding</span>
+          <span class="tag">Ollama · 本地推理</span>
+        </div>
+      </div>
+      <div class="query-box">
+        <textarea id="questionInput" rows="2" placeholder="输入一个多跳问题，例如：the films that share directors with the film [Catch Me If You Can] were in which languages"></textarea>
+        <button id="runBtn" class="run-btn">
+          <span class="run-label">开始推理</span>
+          <span class="run-arrow">→</span>
+        </button>
+      </div>
+      <div class="controls">
+        <div class="ctrl-group">
+          <span class="ctrl-label">推理跳数</span>
+          <div class="segmented" id="hopSeg">
+            <button data-hop="auto" class="active">自动</button>
+            <button data-hop="1">1 跳</button>
+            <button data-hop="2">2 跳</button>
+            <button data-hop="3">3 跳</button>
+          </div>
+        </div>
+        <div class="ctrl-group">
+          <span class="ctrl-label">搜索策略</span>
+          <select id="methodSel">
+            <option value="hybrid" selected>混合搜索 A* + MCTS + GA</option>
+            <option value="astar">仅 A* 启发式搜索</option>
+            <option value="mcts">仅 MCTS 树搜索</option>
+            <option value="ga">仅遗传算法</option>
+            <option value="exhaustive">全枚举（上界）</option>
+            <option value="beam">经典 Beam 搜索</option>
+          </select>
+        </div>
+        <label class="switch"><input type="checkbox" id="llmToggle" checked /><span class="slider"></span><span class="switch-text">大模型语义引导</span></label>
+        <label class="switch"><input type="checkbox" id="calToggle" checked /><span class="slider"></span><span class="switch-text">置信度校准与拒答</span></label>
+      </div>
+      <div class="examples">
+        <span class="examples-label">试一试</span>
+        <div id="exampleChips" class="chips"></div>
+      </div>
+    </section>
+
+    <!-- ============ Loading ============ -->
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <div id="loadingText">正在检索知识图谱、执行混合路径搜索…</div>
+    </div>
+
+    <!-- ============ Result ============ -->
+    <div id="resultArea" class="hidden">
+      <section class="grid-2">
+        <!-- Answer card -->
+        <div class="panel answer-panel" id="answerPanel">
+          <div class="panel-title-row">
+            <div class="panel-title"><span class="dot dot-teal"></span>推理结论</div>
+            <div class="mini-stats" id="timingStats"></div>
+          </div>
+          <div class="entity-line">
+            <span class="entity-label">主题实体</span>
+            <span class="entity-chip" id="entityChip">—</span>
+            <span class="arrow-sep">·</span>
+            <span class="entity-label">推理跳数</span>
+            <span class="hop-badge" id="hopBadge">—</span>
+            <span class="entity-label" style="margin-left:10px">知识图谱类型</span>
+            <span class="type-badge" id="typeBadge">—</span>
+          </div>
+          <div class="path-line">
+            <span class="entity-label">证据路径</span>
+            <div id="predPath" class="path-chips"></div>
+          </div>
+          <div id="abstainBanner" class="abstain hidden">
+            <div class="abstain-icon">!</div>
+            <div>
+              <div class="abstain-title">证据置信度不足，系统主动拒答</div>
+              <div class="abstain-sub" id="abstainSub">最高置信度低于校准阈值，避免给出无知识图谱依据的幻觉答案。</div>
+            </div>
+          </div>
+          <div class="answer-body">
+            <div class="answer-list-wrap">
+              <div class="answer-label">答案实体 <span id="answerCount" class="count-badge">0</span></div>
+              <div id="answerList" class="answer-list"></div>
+            </div>
+            <div class="confidence-wrap">
+              <svg id="confRing" viewBox="0 0 120 120" width="128" height="128"></svg>
+              <div class="conf-meta">
+                <div class="conf-label">校准置信度</div>
+                <div class="conf-sub" id="confRaw">原始分数 —</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Graph -->
+        <div class="panel graph-panel">
+          <div class="panel-title-row">
+            <div class="panel-title"><span class="dot dot-indigo"></span>证据子图</div>
+            <div class="legend">
+              <span><i class="lg lg-start"></i>主题实体</span>
+              <span><i class="lg lg-mid"></i>中间实体</span>
+              <span><i class="lg lg-ans"></i>答案实体</span>
+            </div>
+          </div>
+          <div id="graphWrap" class="graph-wrap"></div>
+        </div>
+      </section>
+
+      <!-- Search process -->
+      <section class="panel search-panel">
+        <div class="panel-title-row">
+          <div class="panel-title"><span class="dot dot-amber"></span>搜索过程 · 三路协同候选生成</div>
+          <div class="fusion-summary" id="fusionSummary"></div>
+        </div>
+        <div class="search-grid">
+          <div class="search-card" id="cardAstar">
+            <div class="sc-head"><span class="sc-name">A*</span><span class="sc-desc">最佳优先 · 可采纳启发式</span></div>
+            <div class="sc-stats" id="astarStats"></div>
+            <div class="sc-chart" id="astarChart"></div>
+          </div>
+          <div class="search-card" id="cardMcts">
+            <div class="sc-head"><span class="sc-name">MCTS</span><span class="sc-desc">PUCT 树搜索 · 先验引导模拟</span></div>
+            <div class="sc-stats" id="mctsStats"></div>
+            <div class="sc-chart" id="mctsChart"></div>
+          </div>
+          <div class="search-card" id="cardGa">
+            <div class="sc-head"><span class="sc-name">GA</span><span class="sc-desc">种群进化 · 交叉与变异</span></div>
+            <div class="sc-stats" id="gaStats"></div>
+            <div class="sc-chart" id="gaChart"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Candidate table -->
+      <section class="panel cand-panel">
+        <div class="panel-title-row">
+          <div class="panel-title"><span class="dot dot-rose"></span>候选路径排序</div>
+          <div class="cand-note">小样本特征校准（逻辑回归）· 按校准概率降序 · 展示前 8 条</div>
+        </div>
+        <div class="table-wrap">
+          <table class="cand-table">
+            <thead>
+              <tr>
+                <th>#</th><th>关系路径</th><th>来源</th><th>答案数</th>
+                <th title="语义向量相似度">语义</th><th title="词面线索匹配">词面</th><th title="大模型规划匹配">LLM</th><th title="对比式检索">检索</th><th title="答案类型一致性">结构</th>
+                <th>概率</th>
+              </tr>
+            </thead>
+            <tbody id="candBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ Metrics dashboard ============ -->
+    <section class="panel dash-panel" id="dashPanel">
+      <div class="panel-title-row">
+        <div class="panel-title"><span class="dot dot-slate"></span>实验总览 · MetaQA 测试集</div>
+        <div class="dash-note">每跳 100 题 × {vanilla, NTM} × 3 跳 = 600 题；少样本记忆 K=64/跳</div>
+      </div>
+      <div id="dashContent" class="dash-grid"></div>
+    </section>
+
+    <footer class="footer">
+      <span>HybridPath-KGQA · 课程论文配套系统</span>
+      <span>知识图谱 <b id="footTriples">—</b> 三元组 · 实体 <b id="footEntities">—</b></span>
+      <span>搜索与排序在本地完成，所有答案均可回溯到证据路径</span>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

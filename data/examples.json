@@ -1,0 +1,83 @@
+[
+  {
+    "question": "who stars in [The Insider]",
+    "hop": 1,
+    "tag": "1 跳 · Vanilla",
+    "expected": [
+      "Al Pacino",
+      "Russell Crowe",
+      "Christopher Plummer",
+      "Diane Venora"
+    ]
+  },
+  {
+    "question": "which films have the same screenwriter of [The Adventures of Pinocchio]",
+    "hop": 2,
+    "tag": "2 跳 · Vanilla",
+    "expected": [
+      "Choking Man",
+      "Pinocchio"
+    ]
+  },
+  {
+    "question": "what were the release years the films starred by [Liane Balaban]",
+    "hop": 2,
+    "tag": "2 跳 · 多答案",
+    "expected": [
+      "1999",
+      "2013"
+    ]
+  },
+  {
+    "question": "the films that share directors with the films [Salvatore Giuliano] are written by who",
+    "hop": 3,
+    "tag": "3 跳 · Vanilla",
+    "expected": [
+      "Francesco Rosi",
+      "Ludovic Halévy",
+      "Prosper Mérimée",
+      "Tonino Guerra",
+      "Carlos Saura",
+      "Primo Levi",
+      "Henri Meilhac"
+    ]
+  },
+  {
+    "question": "the movies that share directors with the movie [All I Want for Christmas] were in which languages",
+    "hop": 3,
+    "tag": "3 跳 · Vanilla",
+    "expected": [
+      "English"
+    ]
+  },
+  {
+    "question": "The films that share actors with the [A Blueprint for Murder] film were released during which years",
+    "hop": 3,
+    "tag": "3 跳 · NTM 复述",
+    "expected": [
+      "1961",
+      "1948",
+      "1949",
+      "1969",
+      "1980",
+      "1942",
+      "1943",
+      "1940",
+      "1946",
+      "1947",
+      "1944",
+      "1945",
+      "1955",
+      "1954",
+      "1956",
+      "1951",
+      "1950",
+      "1953",
+      "1952",
+      "1958",
+      "1977",
+      "1971",
+      "1970"
+    ]
+  }
+]

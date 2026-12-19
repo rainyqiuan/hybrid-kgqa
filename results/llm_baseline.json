@@ -1,0 +1,4522 @@
+{
+ "per_hop": {
+  "1": {
+   "n": 60,
+   "em": 0.05,
+   "f1": 0.098,
+   "hallucinated_answer_rate": 0.87,
+   "question_with_unsupported_rate": 0.85,
+   "empty_answer_rate": 0.05
+  },
+  "2": {
+   "n": 60,
+   "em": 0.0167,
+   "f1": 0.0386,
+   "hallucinated_answer_rate": 0.8743,
+   "question_with_unsupported_rate": 0.7167,
+   "empty_answer_rate": 0.1667
+  },
+  "3": {
+   "n": 60,
+   "em": 0.0833,
+   "f1": 0.1906,
+   "hallucinated_answer_rate": 0.3613,
+   "question_with_unsupported_rate": 0.3167,
+   "empty_answer_rate": 0.1333
+  }
+ },
+ "summary": {
+  "n": 180,
+  "em": 0.05,
+  "f1": 0.1091,
+  "hallucinated_answer_rate": 0.6884,
+  "question_with_unsupported_rate": 0.6278,
+  "empty_answer_rate": 0.1167
+ },
+ "rows": [
+  {
+   "id": "ntm-1hop-000",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Al Pacino",
+    "Christopher Plummer",
+    "Diane Venora",
+    "Russell Crowe"
+   ]
+  },
+  {
+   "id": "ntm-1hop-001",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 5,
+   "n_hallucinated": 0,
+   "n_unsupported": 5,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Fargo",
+    "The Big Lebowski",
+    "The Hangover",
+    "The Hangover Part II",
+    "The Hangover Part III"
+   ],
+   "gold": [
+    "Exporting Raymond"
+   ]
+  },
+  {
+   "id": "ntm-1hop-002",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Alan Bridges"
+   ],
+   "gold": [
+    "The Hireling"
+   ]
+  },
+  {
+   "id": "ntm-1hop-003",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Drama"
+   ],
+   "gold": [
+    "Comedy",
+    "Short"
+   ]
+  },
+  {
+   "id": "ntm-1hop-004",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Jeanne Moreau",
+    "Marilyn Miller"
+   ],
+   "gold": [
+    "Alain Delon",
+    "Marianne Faithfull",
+    "Marius Goring",
+    "Roger Mutton"
+   ]
+  },
+  {
+   "id": "ntm-1hop-005",
+   "hop": 1,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "1980"
+   ],
+   "gold": [
+    "1980"
+   ]
+  },
+  {
+   "id": "ntm-1hop-006",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1968"
+   ],
+   "gold": [
+    "1966"
+   ]
+  },
+  {
+   "id": "ntm-1hop-007",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "At Long Last Love"
+   ],
+   "gold": [
+    "1975"
+   ]
+  },
+  {
+   "id": "ntm-1hop-008",
+   "hop": 1,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "David Lynch"
+   ],
+   "gold": [
+    "David Lynch"
+   ]
+  },
+  {
+   "id": "ntm-1hop-009",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Howard Hawks"
+   ],
+   "gold": [
+    "Alfred Hitchcock"
+   ]
+  },
+  {
+   "id": "ntm-1hop-010",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 5,
+   "n_hallucinated": 0,
+   "n_unsupported": 5,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Dustin Hoffman",
+    "Glenn Close",
+    "Jeff Bridges",
+    "Kathleen Turner",
+    "Morgan Freeman"
+   ],
+   "gold": [
+    "John Myhers",
+    "Viveca Lindfors"
+   ]
+  },
+  {
+   "id": "ntm-1hop-011",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2001"
+   ],
+   "gold": [
+    "2007"
+   ]
+  },
+  {
+   "id": "ntm-1hop-012",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last Days of American Crime"
+   ],
+   "gold": [
+    "The Sword and the Sorcerer"
+   ]
+  },
+  {
+   "id": "ntm-1hop-013",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Cesar Millan"
+   ],
+   "gold": [
+    "Richard Berry"
+   ]
+  },
+  {
+   "id": "ntm-1hop-014",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Peter Benchley"
+   ],
+   "gold": [
+    "Brian Taggert",
+    "Chauncey G. Parker III"
+   ]
+  },
+  {
+   "id": "ntm-1hop-015",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 2,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Girl in the Spider's Web",
+    "The Girl with the Dragon Tattoo",
+    "The Last Days of American Crime"
+   ],
+   "gold": [
+    "The Left-Hand Side of the Fridge"
+   ]
+  },
+  {
+   "id": "ntm-1hop-016",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Mother (film)"
+   ],
+   "gold": [
+    "2003"
+   ]
+  },
+  {
+   "id": "ntm-1hop-017",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Action film"
+   ],
+   "gold": [
+    "Action"
+   ]
+  },
+  {
+   "id": "ntm-1hop-018",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "James Cameron"
+   ],
+   "gold": [
+    "Andrew Jarecki"
+   ]
+  },
+  {
+   "id": "ntm-1hop-019",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Man from Earth"
+   ],
+   "gold": [
+    "The Punk Syndrome"
+   ]
+  },
+  {
+   "id": "ntm-1hop-020",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.6666666666666666,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Joan Fontaine",
+    "Peter Lorre"
+   ],
+   "gold": [
+    "Peter Lorre"
+   ]
+  },
+  {
+   "id": "ntm-1hop-021",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "English"
+   ],
+   "gold": [
+    "Korean"
+   ]
+  },
+  {
+   "id": "ntm-1hop-022",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.11764705882352941,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "The Way We Were"
+   ],
+   "gold": [
+    "A Star Is Born",
+    "All Night Long",
+    "Funny Girl",
+    "Funny Lady",
+    "Hello, Dolly!",
+    "Meet the Fockers",
+    "Nuts",
+    "The Guilt Trip",
+    "The Main Event",
+    "The Mirror Has Two Faces",
+    "The Owl and the Pussycat",
+    "The Prince of Tides",
+    "The Way We Were",
+    "Up the Sandbox",
+    "What's Up, Doc?",
+    "Yentl"
+   ]
+  },
+  {
+   "id": "ntm-1hop-023",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.2608695652173913,
+   "n_pred": 5,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Almost Famous",
+    "Edward Scissorhands",
+    "Heathers",
+    "Mermaids",
+    "The Virgin Suicides"
+   ],
+   "gold": [
+    "Autumn in New York",
+    "Boys",
+    "Edward Scissorhands",
+    "Girl, Interrupted",
+    "Heathers",
+    "Little Women",
+    "Lost Souls",
+    "Mermaids",
+    "Mr. Deeds",
+    "Reality Bites",
+    "Stay Cool",
+    "The Age of Innocence",
+    "The Crucible",
+    "The Dilemma",
+    "The Iceman",
+    "The Last Word",
+    "The Letter",
+    "Welcome Home, Roxy Carmichael"
+   ]
+  },
+  {
+   "id": "ntm-1hop-024",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 4,
+   "n_hallucinated": 0,
+   "n_unsupported": 4,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Faculty",
+    "The Grudge",
+    "The Others",
+    "The Ring"
+   ],
+   "gold": [
+    "The Battery"
+   ]
+  },
+  {
+   "id": "ntm-1hop-025",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Eternal Sunshine of the Spotless Mind",
+    "The King's Speech",
+    "The Shape of Water"
+   ],
+   "gold": [
+    "Blue Jasmine"
+   ]
+  },
+  {
+   "id": "ntm-1hop-026",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Little Miss Marker"
+   ]
+  },
+  {
+   "id": "ntm-1hop-027",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 2,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Helen S. Scott",
+    "Janet Scott"
+   ],
+   "gold": [
+    "Christianna Brand",
+    "Emma Thompson"
+   ]
+  },
+  {
+   "id": "ntm-1hop-028",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Rian Johnson"
+   ],
+   "gold": [
+    "Abbas Kiarostami"
+   ]
+  },
+  {
+   "id": "ntm-1hop-029",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Beetlejuice"
+   ],
+   "gold": [
+    "Larry Wilson",
+    "Michael McDowell",
+    "Warren Skaaren"
+   ]
+  },
+  {
+   "id": "ntm-1hop-030",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Columbia Pictures"
+   ],
+   "gold": [
+    "The Brasher Doubloon",
+    "The Buddy Holly Story"
+   ]
+  },
+  {
+   "id": "ntm-1hop-031",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Great Expectations"
+   ],
+   "gold": [
+    "Miller's Crossing",
+    "Schindler's List"
+   ]
+  },
+  {
+   "id": "ntm-1hop-032",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Lynne Ramsay"
+   ],
+   "gold": [
+    "Edward Burns"
+   ]
+  },
+  {
+   "id": "ntm-1hop-033",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.6666666666666666,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Anthony Burgess"
+   ],
+   "gold": [
+    "Anthony Burgess",
+    "Stanley Kubrick"
+   ]
+  },
+  {
+   "id": "ntm-1hop-034",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2008"
+   ],
+   "gold": [
+    "2009"
+   ]
+  },
+  {
+   "id": "ntm-1hop-035",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last Days of American Crime"
+   ],
+   "gold": [
+    "Cabaret Balkan"
+   ]
+  },
+  {
+   "id": "ntm-1hop-036",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Sylvester Stallone"
+   ],
+   "gold": [
+    "Walter Hill"
+   ]
+  },
+  {
+   "id": "ntm-1hop-037",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Drama",
+    "Historical",
+    "Romance"
+   ],
+   "gold": [
+    "france",
+    "françois truffaut",
+    "gérard depardieu"
+   ]
+  },
+  {
+   "id": "ntm-1hop-038",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "John Carpenter"
+   ],
+   "gold": [
+    "Tim Fehlbaum"
+   ]
+  },
+  {
+   "id": "ntm-1hop-039",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Peter Berg"
+   ],
+   "gold": [
+    "David Hare"
+   ]
+  },
+  {
+   "id": "ntm-1hop-040",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2001"
+   ],
+   "gold": [
+    "2009"
+   ]
+  },
+  {
+   "id": "ntm-1hop-041",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.6666666666666666,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Comedy"
+   ],
+   "gold": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "ntm-1hop-042",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Bye Bye Birdie",
+    "Johnny Dangerously",
+    "Plaza Suite",
+    "The Fan"
+   ]
+  },
+  {
+   "id": "ntm-1hop-043",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Paulo César Sarafim"
+   ],
+   "gold": [
+    "Karim Aïnouz"
+   ]
+  },
+  {
+   "id": "ntm-1hop-044",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last Days of American Crime"
+   ],
+   "gold": [
+    "In Her Skin"
+   ]
+  },
+  {
+   "id": "ntm-1hop-045",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 4,
+   "n_hallucinated": 0,
+   "n_unsupported": 4,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Henry Fonda",
+    "James Stewart",
+    "John Wayne",
+    "Linda Darnell"
+   ],
+   "gold": [
+    "Barbara Britton",
+    "Brian Donlevy",
+    "Joel McCrea",
+    "Sonny Tufts"
+   ]
+  },
+  {
+   "id": "ntm-1hop-046",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Jean-Luc Godard"
+   ],
+   "gold": [
+    "Christophe Barratier"
+   ]
+  },
+  {
+   "id": "ntm-1hop-047",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Royal Canadian Mounted Police"
+   ],
+   "gold": [
+    "Adventure"
+   ]
+  },
+  {
+   "id": "ntm-1hop-048",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 5,
+   "n_hallucinated": 1,
+   "n_unsupported": 4,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Cheech Marin",
+    "David Spade",
+    "Paul Rodriguez",
+    "Seth Rogan",
+    "Tommy Chong"
+   ],
+   "gold": [
+    "Trey Parker"
+   ]
+  },
+  {
+   "id": "ntm-1hop-049",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "gold": [
+    "british",
+    "eric idle",
+    "jonathan lynn",
+    "nuns",
+    "robbie coltrane"
+   ]
+  },
+  {
+   "id": "ntm-1hop-050",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Keith (2005 film)"
+   ],
+   "gold": [
+    "2008"
+   ]
+  },
+  {
+   "id": "ntm-1hop-051",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Angels in the Outfield"
+   ],
+   "gold": [
+    "1951"
+   ]
+  },
+  {
+   "id": "ntm-1hop-052",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Jean-Pierre Jeunet"
+   ],
+   "gold": [
+    "Gérard Krawczyk"
+   ]
+  },
+  {
+   "id": "ntm-1hop-053",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Exploitation film"
+   ],
+   "gold": [
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "ntm-1hop-054",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.5,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Crime",
+    "Film noir"
+   ],
+   "gold": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "ntm-1hop-055",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last Days of American Crime"
+   ],
+   "gold": [
+    "Kinetta"
+   ]
+  },
+  {
+   "id": "ntm-1hop-056",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2014"
+   ],
+   "gold": [
+    "2009"
+   ]
+  },
+  {
+   "id": "ntm-1hop-057",
+   "hop": 1,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "1956"
+   ],
+   "gold": [
+    "1956"
+   ]
+  },
+  {
+   "id": "ntm-1hop-058",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Robert Towne"
+   ],
+   "gold": [
+    "Samira Makhmalbaf"
+   ]
+  },
+  {
+   "id": "ntm-1hop-059",
+   "hop": 1,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 9,
+   "n_hallucinated": 3,
+   "n_unsupported": 6,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Double Life of Veronique",
+    "The Flowers of Madrid",
+    "The Hour of the Furnaces",
+    "The Last Days of the Romanovs",
+    "The Last Metro",
+    "The Man Who Would Be King",
+    "The Sea Inside",
+    "The Secret in Their Eyes",
+    "The Spirit of the Beehive"
+   ],
+   "gold": [
+    "Mondays in the Sun",
+    "Princesas"
+   ]
+  },
+  {
+   "id": "ntm-2hop-000",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 2,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Mission: Impossible",
+    "The Man from U.N.C.L.E."
+   ],
+   "gold": [
+    "Blazing Saddles",
+    "Candy",
+    "Catch-22",
+    "First Family",
+    "High Anxiety",
+    "Life Stinks",
+    "Protocol",
+    "Spaceballs",
+    "The Day of the Dolphin",
+    "The Graduate",
+    "The Producers",
+    "The Twelve Chairs",
+    "To Die For",
+    "What's Up, Doc?",
+    "Young Frankenstein"
+   ]
+  },
+  {
+   "id": "ntm-2hop-001",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1999",
+    "2013"
+   ]
+  },
+  {
+   "id": "ntm-2hop-002",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 10,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Adventures of Huckleberry Finn",
+    "The Adventures of Pinocchio",
+    "The Adventures of Tom Sawyer",
+    "The Four Feathers",
+    "The Last Days of Pompeii",
+    "The Last of the Mohicans",
+    "The Man in the Iron Mask",
+    "The New World",
+    "The Patriot",
+    "The Prisoner of Zenda"
+   ],
+   "gold": [
+    "Choking Man",
+    "Pinocchio"
+   ]
+  },
+  {
+   "id": "ntm-2hop-003",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Barbara Steele"
+   ]
+  },
+  {
+   "id": "ntm-2hop-004",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 6,
+   "n_hallucinated": 2,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Creed",
+    "Million Dollar Baby",
+    "Rocky",
+    "The Fighter",
+    "The Iron Giant",
+    "The Wrestler (2008 film)"
+   ],
+   "gold": [
+    "Big Fan",
+    "The Onion Movie"
+   ]
+  },
+  {
+   "id": "ntm-2hop-005",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.28571428571428575,
+   "n_pred": 5,
+   "n_hallucinated": 1,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Biography",
+    "Drama",
+    "Historical drama",
+    "Thriller",
+    "War"
+   ],
+   "gold": [
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "ntm-2hop-006",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 9,
+   "n_hallucinated": 1,
+   "n_unsupported": 8,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Ravenous",
+    "The Crying Game",
+    "The Girl with the Dragon Tattoo",
+    "The Girl with the Dragon Tattoo (2011)",
+    "The Hound of the Baskervilles",
+    "The Last of the Mohicans",
+    "The Man Who Fell to Earth",
+    "The Proposition",
+    "The Quiet Man"
+   ],
+   "gold": [
+    "1999"
+   ]
+  },
+  {
+   "id": "ntm-2hop-007",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 10,
+   "n_hallucinated": 1,
+   "n_unsupported": 9,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Cate Blanchett",
+    "Emma Stone",
+    "Jennifer Aniston",
+    "Julia Roberts",
+    "Lena Dunham",
+    "Mindy Kaling",
+    "Rachel McAdams",
+    "Sandra Bullock",
+    "Tilda Swinton",
+    "Zooey Deschanel"
+   ],
+   "gold": [
+    "Bill Hader",
+    "Danny Huston",
+    "Josh Lucas",
+    "Larry David",
+    "Madhur Mittal",
+    "Nicolas Cage",
+    "Philip Baker Hall",
+    "Rhona Mitra",
+    "Suraj Sharma"
+   ]
+  },
+  {
+   "id": "ntm-2hop-008",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Michael Haneke"
+   ],
+   "gold": [
+    "Louis Paul Boon",
+    "Stijn Coninx"
+   ]
+  },
+  {
+   "id": "ntm-2hop-009",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 12,
+   "n_hallucinated": 2,
+   "n_unsupported": 10,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1994",
+    "1998",
+    "2001",
+    "2003",
+    "2005",
+    "2007",
+    "2009",
+    "2011",
+    "2013",
+    "2015",
+    "2017",
+    "2019"
+   ],
+   "gold": [
+    "2014"
+   ]
+  },
+  {
+   "id": "ntm-2hop-010",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 5,
+   "n_hallucinated": 2,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Departed",
+    "The Good Shepherd",
+    "The Last Station",
+    "The Pacific",
+    "The Young Pope"
+   ],
+   "gold": [
+    "A Perfect World",
+    "Absolute Power",
+    "American Sniper",
+    "Bird",
+    "Blood Work",
+    "Breezy",
+    "Bronco Billy",
+    "Changeling",
+    "Firefox",
+    "Flags of Our Fathers",
+    "Gran Torino",
+    "Heartbreak Ridge",
+    "Hereafter",
+    "High Plains Drifter",
+    "Honkytonk Man",
+    "Invictus",
+    "J. Edgar",
+    "Jersey Boys",
+    "Letters from Iwo Jima",
+    "Midnight in the Garden of Good and Evil",
+    "Million Dollar Baby",
+    "Mystic River",
+    "Pale Rider",
+    "Play Misty for Me",
+    "Sudden Impact",
+    "The Bridges of Madison County",
+    "The Eiger Sanction",
+    "The Gauntlet",
+    "The Outlaw Josey Wales",
+    "The Rookie",
+    "True Crime",
+    "Unforgiven",
+    "White Hunter Black Heart"
+   ]
+  },
+  {
+   "id": "ntm-2hop-011",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Guillermo del Toro"
+   ],
+   "gold": [
+    "Daniel Myrick"
+   ]
+  },
+  {
+   "id": "ntm-2hop-012",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Wicker Man",
+    "The Wicker Man (1973)"
+   ],
+   "gold": [
+    "1963"
+   ]
+  },
+  {
+   "id": "ntm-2hop-013",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Woman in Black",
+    "The Woman in Black 2: Angel of Death"
+   ],
+   "gold": [
+    "1992",
+    "1996",
+    "1998",
+    "2000"
+   ]
+  },
+  {
+   "id": "ntm-2hop-014",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1954",
+    "1985",
+    "1998",
+    "2003",
+    "2006",
+    "2014"
+   ]
+  },
+  {
+   "id": "ntm-2hop-015",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Ridley Scott",
+    "Tony Scott"
+   ],
+   "gold": [
+    "Hugh Gray",
+    "John Twist",
+    "N. Richard Nash"
+   ]
+  },
+  {
+   "id": "ntm-2hop-016",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Chris Stafford"
+   ],
+   "gold": [
+    "Andersen Gabrych",
+    "Tina Holmes"
+   ]
+  },
+  {
+   "id": "ntm-2hop-017",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 10,
+   "n_hallucinated": 2,
+   "n_unsupported": 8,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "David Bamber",
+    "Graham McTavish",
+    "Ian Holm",
+    "Ian McKellen",
+    "Julian Sands",
+    "Peter Dinklage",
+    "Richard Armitage",
+    "Timothy Dalton",
+    "Tom Felton",
+    "Tom Hiddleston"
+   ],
+   "gold": [
+    "Alfred Molina",
+    "Bill Thompson",
+    "Connie Nielsen",
+    "Ed Harris",
+    "Eduardo Noriega",
+    "Emmy Rossum",
+    "January Jones",
+    "Jason Scott Lee",
+    "Jeremy Sumpter",
+    "Jodie Whittaker",
+    "Kathryn Beaumont",
+    "Kurt Russell",
+    "Lynn Redgrave",
+    "Maria Bello",
+    "Sofia Milos",
+    "Theresa Russell",
+    "Viggo Mortensen"
+   ]
+  },
+  {
+   "id": "ntm-2hop-018",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1937",
+    "1982",
+    "1984",
+    "2005",
+    "2007"
+   ]
+  },
+  {
+   "id": "ntm-2hop-019",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 10,
+   "n_hallucinated": 1,
+   "n_unsupported": 9,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Dina Meyer",
+    "James Wolk",
+    "Joshua Dallas",
+    "Kiefer Sutherland",
+    "Lena Headey",
+    "Michael B. Jordan",
+    "Mila Kunis",
+    "Shane West",
+    "Shawn Ashmore",
+    "Terry O'Quinn"
+   ],
+   "gold": [
+    "Katia Winter"
+   ]
+  },
+  {
+   "id": "ntm-2hop-020",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Musical"
+   ],
+   "gold": [
+    "Family"
+   ]
+  },
+  {
+   "id": "ntm-2hop-021",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1985-06-14"
+   ],
+   "gold": [
+    "1925",
+    "1990"
+   ]
+  },
+  {
+   "id": "ntm-2hop-022",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "James Bridie",
+    "John W. Robinson",
+    "Robert Morley"
+   ],
+   "gold": [
+    "Agatha Christie",
+    "Anatole de Grunwald",
+    "Claud Cockburn",
+    "Edward Wooll",
+    "Eric Ambler",
+    "Ivan Lyons",
+    "James Agee",
+    "James P. Cavanagh",
+    "John Huston",
+    "Joseph Conrad",
+    "Karl Tunberg",
+    "Ken Hughes",
+    "Monja Danischewsky",
+    "Truman Capote"
+   ]
+  },
+  {
+   "id": "ntm-2hop-023",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 2,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "John M. Jackson",
+    "Michael Hirst",
+    "Peter J. Lucas"
+   ],
+   "gold": [
+    "Michael H. Weber",
+    "Scott Neustadter"
+   ]
+  },
+  {
+   "id": "ntm-2hop-024",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1986",
+    "1987",
+    "1988",
+    "1990",
+    "1991",
+    "1993",
+    "1995",
+    "1997",
+    "1998"
+   ]
+  },
+  {
+   "id": "ntm-2hop-025",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Girl Who Lived in the Treehouse",
+    "The Girl Who Played with Fire",
+    "The Girl with the Dragon Tattoo"
+   ],
+   "gold": [
+    "Deep Red",
+    "Do You Like Hitchcock?",
+    "Dracula 3D",
+    "Four Flies on Grey Velvet",
+    "Giallo",
+    "Inferno",
+    "Opera",
+    "Phenomena",
+    "Suspiria",
+    "The Bird with the Crystal Plumage",
+    "The Card Player",
+    "The Stendhal Syndrome",
+    "Trauma",
+    "Two Evil Eyes"
+   ]
+  },
+  {
+   "id": "ntm-2hop-026",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Lars von Trier",
+    "Peter Mullan",
+    "Søren Rasted"
+   ],
+   "gold": [
+    "Cilla Jackert"
+   ]
+  },
+  {
+   "id": "ntm-2hop-027",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 8,
+   "n_hallucinated": 5,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "King Solomon's Mines",
+    "She",
+    "The Black Pirate",
+    "The Curse of the Mummy",
+    "The Jewel of Seven Stars",
+    "The Lady of the Rings",
+    "The People of the Mist",
+    "The Prisoner of Zenda"
+   ],
+   "gold": [
+    "1935",
+    "1965"
+   ]
+  },
+  {
+   "id": "ntm-2hop-028",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.6666666666666666,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English"
+   ],
+   "gold": [
+    "English",
+    "French"
+   ]
+  },
+  {
+   "id": "ntm-2hop-029",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Peter Sellers"
+   ],
+   "gold": [
+    "Bibi Besch",
+    "James Sikking",
+    "William McNamara"
+   ]
+  },
+  {
+   "id": "ntm-2hop-030",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 4,
+   "n_hallucinated": 1,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2008",
+    "2010",
+    "2015",
+    "2017"
+   ],
+   "gold": [
+    "2011",
+    "2013"
+   ]
+  },
+  {
+   "id": "ntm-2hop-031",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Esther Furst"
+   ],
+   "gold": [
+    "Clark L. Paylow"
+   ]
+  },
+  {
+   "id": "ntm-2hop-032",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1999"
+   ]
+  },
+  {
+   "id": "ntm-2hop-033",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1979",
+    "1991"
+   ]
+  },
+  {
+   "id": "ntm-2hop-034",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1986",
+    "1990",
+    "1996",
+    "2002",
+    "2008",
+    "2011"
+   ]
+  },
+  {
+   "id": "ntm-2hop-035",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.36363636363636365,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Drama",
+    "Satire"
+   ],
+   "gold": [
+    "Adventure",
+    "Animation",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Fantasy",
+    "Music",
+    "Romance"
+   ]
+  },
+  {
+   "id": "ntm-2hop-036",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 8,
+   "n_hallucinated": 0,
+   "n_unsupported": 8,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "David Lean",
+    "Frank Langella",
+    "John Ford",
+    "John Huston",
+    "John Schlesinger",
+    "Peter Yates",
+    "Robert Wise",
+    "Stanley Kubrick"
+   ],
+   "gold": [
+    "Michael Cimino",
+    "Richard Donner"
+   ]
+  },
+  {
+   "id": "ntm-2hop-037",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Erich Hoeber"
+   ],
+   "gold": [
+    "Errol Flynn",
+    "Kyra Sedgwick",
+    "Robbie Coltrane",
+    "Robin Tunney"
+   ]
+  },
+  {
+   "id": "ntm-2hop-038",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 4,
+   "n_hallucinated": 3,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Girl in the Spider's Web",
+    "The Last Days of American Crime",
+    "The Last Days of American Crime (2016)",
+    "The Man from Planet X"
+   ],
+   "gold": [
+    "Caprice",
+    "Son of Paleface",
+    "Susan Slept Here",
+    "The Disorderly Orderly",
+    "The Girl Can't Help It",
+    "The Glass Bottom Boat"
+   ]
+  },
+  {
+   "id": "ntm-2hop-039",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "English",
+    "French",
+    "Polish"
+   ],
+   "gold": [
+    "German"
+   ]
+  },
+  {
+   "id": "ntm-2hop-040",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Peter Berg"
+   ],
+   "gold": [
+    "Mervyn LeRoy"
+   ]
+  },
+  {
+   "id": "ntm-2hop-041",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Frank Langella",
+    "Robert Redford"
+   ],
+   "gold": [
+    "Brett Ratner",
+    "Luis Mandoki"
+   ]
+  },
+  {
+   "id": "ntm-2hop-042",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Peter Bogdanovich"
+   ],
+   "gold": [
+    "Jack Conway",
+    "Vincent Sherman",
+    "William K. Howard"
+   ]
+  },
+  {
+   "id": "ntm-2hop-043",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Paul Iacono"
+   ],
+   "gold": [
+    "Darren Stein"
+   ]
+  },
+  {
+   "id": "ntm-2hop-044",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 5,
+   "n_hallucinated": 2,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Daisy Ridley",
+    "Jesse McCartney",
+    "Joshua Dallas",
+    "Michael B. Jordan",
+    "Nathan Fillion"
+   ],
+   "gold": [
+    "Danny Glover",
+    "Dave Foley",
+    "Dennis Hopper",
+    "Glenn Close",
+    "Joan Cusack",
+    "John Corbett",
+    "Justin Long",
+    "Kate Hudson",
+    "Ken Leung",
+    "Kevin Spacey",
+    "Patrick Warburton",
+    "Paul Rust"
+   ]
+  },
+  {
+   "id": "ntm-2hop-045",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Girl with the Crooked Smile",
+    "The Square"
+   ],
+   "gold": [
+    "Ruhi Singh"
+   ]
+  },
+  {
+   "id": "ntm-2hop-046",
+   "hop": 2,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Norwegian"
+   ],
+   "gold": [
+    "Norwegian"
+   ]
+  },
+  {
+   "id": "ntm-2hop-047",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "gold": [
+    "Comedy"
+   ]
+  },
+  {
+   "id": "ntm-2hop-048",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 2,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Sharon Kaye",
+    "Sheldon Patinkin"
+   ],
+   "gold": [
+    "Joseph Kahn",
+    "Mark Palermo"
+   ]
+  },
+  {
+   "id": "ntm-2hop-049",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Horror",
+    "Science Fiction"
+   ],
+   "gold": [
+    "Western"
+   ]
+  },
+  {
+   "id": "ntm-2hop-050",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "gold": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "ntm-2hop-051",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Dominic Bogart",
+    "Sasha Roiz"
+   ]
+  },
+  {
+   "id": "ntm-2hop-052",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 4,
+   "n_hallucinated": 0,
+   "n_unsupported": 4,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "gold": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "ntm-2hop-053",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Joseph W. Sarno"
+   ],
+   "gold": [
+    "Peter Sattler"
+   ]
+  },
+  {
+   "id": "ntm-2hop-054",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 2,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last Days of American Crime",
+    "The Last Days of American Crime (2016)"
+   ],
+   "gold": [
+    "Heather Graham",
+    "Kelly Lynch",
+    "Matt Dillon"
+   ]
+  },
+  {
+   "id": "ntm-2hop-055",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Tom Dey"
+   ],
+   "gold": [
+    "Alfred Gough",
+    "Miles Millar"
+   ]
+  },
+  {
+   "id": "ntm-2hop-056",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "2009"
+   ]
+  },
+  {
+   "id": "ntm-2hop-057",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Fugitive Kind",
+    "The Man Who Would Be King"
+   ],
+   "gold": [
+    "2011"
+   ]
+  },
+  {
+   "id": "ntm-2hop-058",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "John Wayne"
+   ],
+   "gold": [
+    "Betsy Baker",
+    "Bruce Campbell"
+   ]
+  },
+  {
+   "id": "ntm-2hop-059",
+   "hop": 2,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "John Ford",
+    "John Huston",
+    "Robert Siodmak"
+   ],
+   "gold": [
+    "Otto Preminger"
+   ]
+  },
+  {
+   "id": "ntm-3hop-000",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Federico Fellini",
+    "Luchino Visconti"
+   ],
+   "gold": [
+    "Carlos Saura",
+    "Francesco Rosi",
+    "Henri Meilhac",
+    "Ludovic Halévy",
+    "Primo Levi",
+    "Prosper Mérimée",
+    "Tonino Guerra"
+   ]
+  },
+  {
+   "id": "ntm-3hop-001",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.12903225806451613,
+   "n_pred": 8,
+   "n_hallucinated": 0,
+   "n_unsupported": 6,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980"
+   ],
+   "gold": [
+    "1940",
+    "1942",
+    "1943",
+    "1944",
+    "1945",
+    "1946",
+    "1947",
+    "1948",
+    "1949",
+    "1950",
+    "1951",
+    "1952",
+    "1953",
+    "1954",
+    "1955",
+    "1956",
+    "1958",
+    "1961",
+    "1969",
+    "1970",
+    "1971",
+    "1977",
+    "1980"
+   ]
+  },
+  {
+   "id": "ntm-3hop-002",
+   "hop": 3,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English"
+   ],
+   "gold": [
+    "English"
+   ]
+  },
+  {
+   "id": "ntm-3hop-003",
+   "hop": 3,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Japanese"
+   ],
+   "gold": [
+    "Japanese"
+   ]
+  },
+  {
+   "id": "ntm-3hop-004",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "John Huston",
+    "Peter Yates"
+   ],
+   "gold": [
+    "Alan Parker",
+    "Alex Proyas",
+    "Anders Anderson",
+    "Andrew Bergman",
+    "Andrew Niccol",
+    "Barbet Schroeder",
+    "Brad Silberling",
+    "Brett Ratner",
+    "Brian De Palma",
+    "Charles Jarrott",
+    "Chris Sanders",
+    "Christopher Coppola",
+    "David Gordon Green",
+    "David Green",
+    "Dominic Sena",
+    "Donald Petrie",
+    "George C. Scott",
+    "Gore Verbinski",
+    "Henry Hathaway",
+    "Hugh Wilson",
+    "Joel Schumacher",
+    "John A. Davis",
+    "John G. Avildsen",
+    "John Woo",
+    "Jon Turteltaub",
+    "Lee Tamahori",
+    "Martha Coolidge",
+    "Martin Scorsese",
+    "Michael Bay",
+    "Mick Jackson",
+    "Mike Figgis",
+    "Neil LaBute",
+    "Norman Jewison",
+    "Oliver Stone",
+    "Paco Cabezas",
+    "Patrick Lussier",
+    "Penelope Spheeris",
+    "Richard Benjamin",
+    "Ridley Scott",
+    "Robert Bierman",
+    "Robin Hardy",
+    "Roger Donaldson",
+    "Sally Potter",
+    "Sam Pillsbury",
+    "Scott Walker",
+    "Stefan Ruzowitzky",
+    "Vic Armstrong",
+    "Walter Hill"
+   ]
+  },
+  {
+   "id": "ntm-3hop-005",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "gold": [
+    "Comedy",
+    "Horror"
+   ]
+  },
+  {
+   "id": "ntm-3hop-006",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1916",
+    "1928",
+    "1950",
+    "1974",
+    "1975",
+    "1976",
+    "1978",
+    "1980",
+    "1983",
+    "1985",
+    "1986",
+    "1988",
+    "1989",
+    "1990",
+    "1994",
+    "1996",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2010",
+    "2012"
+   ]
+  },
+  {
+   "id": "ntm-3hop-007",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.8,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Drama"
+   ],
+   "gold": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "ntm-3hop-008",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Pirate Movie",
+    "The Pirate Radio Station"
+   ],
+   "gold": [
+    "1950",
+    "1984",
+    "1986",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2007",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013"
+   ]
+  },
+  {
+   "id": "ntm-3hop-009",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Betty Compson",
+    "Erich von Stroheim",
+    "Mary Philbin",
+    "Maude George",
+    "Miss DuPont",
+    "Norman Kerry",
+    "Rudolph Christians"
+   ]
+  },
+  {
+   "id": "ntm-3hop-010",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "2001",
+    "2003",
+    "2004",
+    "2005",
+    "2008",
+    "2012"
+   ]
+  },
+  {
+   "id": "ntm-3hop-011",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Randal Kleiser"
+   ],
+   "gold": [
+    "Aldous Huxley",
+    "Ben Stahl",
+    "Bill Walsh",
+    "Charlotte Brontë",
+    "Don DaGradi",
+    "Don Tait",
+    "Eleanore Griffin",
+    "Esther Forbes",
+    "Fannie Hurst",
+    "Felix Salten",
+    "Franco Zeffirelli",
+    "Fred Gipson",
+    "Gene Quintano",
+    "Helen Deutsch",
+    "James R. Silke",
+    "John Houseman",
+    "Jules Verne",
+    "Lawrence Edward Watkin",
+    "Leopold Atlas",
+    "Lowell S. Hawley",
+    "Mary Norton",
+    "Mildred Gordon",
+    "Moira Buffini",
+    "Polan Banks",
+    "Robert Stevenson",
+    "William Ludwig",
+    "William Tunberg"
+   ]
+  },
+  {
+   "id": "ntm-3hop-012",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1938",
+    "1999",
+    "2003",
+    "2006",
+    "2010"
+   ]
+  },
+  {
+   "id": "ntm-3hop-013",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 11,
+   "n_hallucinated": 3,
+   "n_unsupported": 2,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1997",
+    "2002",
+    "2004",
+    "2006",
+    "2008",
+    "2010",
+    "2012",
+    "2014",
+    "2016",
+    "2018",
+    "2020"
+   ],
+   "gold": [
+    "1965",
+    "1990",
+    "1993"
+   ]
+  },
+  {
+   "id": "ntm-3hop-014",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Nicolas Roeg"
+   ],
+   "gold": [
+    "Alan Alda",
+    "Bill L. Norton",
+    "Colin MacInnes",
+    "Cornel Wilde",
+    "Dennis Lee",
+    "Don Carpenter",
+    "Don Coscarelli",
+    "George Lucas",
+    "Ira Sachs",
+    "Ivan Davis",
+    "Jim Henson",
+    "Jules Furthman",
+    "Larry Cohen",
+    "Leigh Brackett",
+    "Lowell Cunningham",
+    "Michael Crichton",
+    "Michael Thomas",
+    "Michael Winner",
+    "Milton Moses Ginsberg",
+    "Paul Simon",
+    "Peter Bowman",
+    "Raymond Chandler",
+    "Richard Shepard",
+    "Robin Cook",
+    "Tamar Brott",
+    "Terry Jones",
+    "Whitley Strieber",
+    "William Faulkner"
+   ]
+  },
+  {
+   "id": "ntm-3hop-015",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "William Shakespeare"
+   ],
+   "gold": [
+    "Al Pacino",
+    "Alan Brown",
+    "Baz Luhrmann",
+    "Cary Fukunaga",
+    "Delbert Mann",
+    "Derek Jarman",
+    "Franco Zeffirelli",
+    "Grigori Kozintsev",
+    "John Gielgud",
+    "Joseph L. Mankiewicz",
+    "Joss Whedon",
+    "Julie Taymor",
+    "Kenneth Branagh",
+    "Laurence Olivier",
+    "Max Reinhardt",
+    "Michael Almereyda",
+    "Michael Hoffman",
+    "Oliver Parker",
+    "Orson Welles",
+    "Paul Mazursky",
+    "Peter Greenaway",
+    "Peter Hall",
+    "Ralph Fiennes",
+    "Richard Thorpe",
+    "Robert Stevenson",
+    "Roman Polanski",
+    "Sidney Franklin",
+    "Stuart Burge",
+    "Tim Blake Nelson",
+    "Tony Richardson",
+    "Uli Edel",
+    "Victor Fleming",
+    "Vishal Bhardwaj",
+    "William Dieterle"
+   ]
+  },
+  {
+   "id": "ntm-3hop-016",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.28571428571428575,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "1998",
+    "2001",
+    "2004"
+   ],
+   "gold": [
+    "1997",
+    "1998",
+    "2006",
+    "2012"
+   ]
+  },
+  {
+   "id": "ntm-3hop-017",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 7,
+   "n_hallucinated": 4,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Bobby",
+    "Dilwale Dulhania Le Jayenge",
+    "Dilwale Dulhania Le Jayenge (1995)",
+    "Kala Pani",
+    "Kuch Kuch Hota Hai",
+    "Lagaan",
+    "Raja Hindustani"
+   ],
+   "gold": [
+    "1997",
+    "1998",
+    "2001",
+    "2010"
+   ]
+  },
+  {
+   "id": "ntm-3hop-018",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.6666666666666666,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "gold": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "War"
+   ]
+  },
+  {
+   "id": "ntm-3hop-019",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Last of the Mohicans",
+    "The New World",
+    "The Patriot"
+   ],
+   "gold": [
+    "1967",
+    "1988",
+    "1995",
+    "1997",
+    "1999",
+    "2000",
+    "2001"
+   ]
+  },
+  {
+   "id": "ntm-3hop-020",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Persian"
+   ]
+  },
+  {
+   "id": "ntm-3hop-021",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Ben Hecht",
+    "Elia Kazan"
+   ],
+   "gold": [
+    "Adolph Green",
+    "Alan Jay Lerner",
+    "Arnold Schulman",
+    "Arthur A. Ross",
+    "Arthur Laurents",
+    "Austregésilo Carrano",
+    "Babe Ruth",
+    "Barré Lyndon",
+    "Betty Comden",
+    "Blake Edwards",
+    "David Loughery",
+    "Dudley Nichols",
+    "Edmund H. North",
+    "Ernest Haycox",
+    "Ernest K. Gann",
+    "Francis Ford Coppola",
+    "Frank Gruber",
+    "Fred Coe",
+    "Fred F. Finklehoffe",
+    "Fredric Brown",
+    "Gavin Lambert",
+    "Gene Kelly",
+    "George MacDonald Fraser",
+    "Guy Trosper",
+    "Hans Habe",
+    "Harold Jacob Smith",
+    "Helen Gurley Brown",
+    "Howard Emmett Rogers",
+    "Jerome Lawrence",
+    "Jerome Robbins",
+    "John Fusco",
+    "John Huston",
+    "John Patrick",
+    "John R. Tunis",
+    "John Wexley",
+    "Luiz Bolognesi",
+    "Marc Reid Rubel",
+    "Max Brand",
+    "Nedrick Young",
+    "Neil H. Swanson",
+    "Raymond Chandler",
+    "Richard Christian Danus",
+    "Richard Sherman",
+    "Rosamond Marshall",
+    "Shonda Rhimes",
+    "Sid Silvers",
+    "Stanley Mann",
+    "Steve Fisher",
+    "Tennessee Williams",
+    "Vera Caspary",
+    "W. Somerset Maugham",
+    "W.R. Burnett",
+    "William Inge"
+   ]
+  },
+  {
+   "id": "ntm-3hop-022",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Rudolfo Anaya"
+   ],
+   "gold": [
+    "Anna Quindlen",
+    "Billy Bob Thornton",
+    "Carl Franklin",
+    "Grace Cary Bickley",
+    "Joseph Finder",
+    "Karen Croner",
+    "Walter Mosley",
+    "Yuri Zeltser"
+   ]
+  },
+  {
+   "id": "ntm-3hop-023",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "James M. Cain"
+   ],
+   "gold": [
+    "Adam Baldwin",
+    "Alec Baldwin",
+    "Ali MacGraw",
+    "Anjelica Huston",
+    "Annette Bening",
+    "Ben Johnson",
+    "Bruce Dern",
+    "Casey Affleck",
+    "Danny Lloyd",
+    "Frank Silvera",
+    "Hardy Krüger",
+    "Irene Kane",
+    "Jack Nicholson",
+    "James Woods",
+    "Jamie Smith",
+    "Jason Patric",
+    "Jessica Alba",
+    "John Cusack",
+    "Kate Hudson",
+    "Kim Basinger",
+    "Kirk Douglas",
+    "Malcolm McDowell",
+    "Marisa Berenson",
+    "Matthew Modine",
+    "Michael Madsen",
+    "Patrick Magee",
+    "R. Lee Ermey",
+    "Rachel Ward",
+    "Ryan O'Neal",
+    "Sally Struthers",
+    "Scatman Crothers",
+    "Shelley Duvall",
+    "Steve McQueen",
+    "Vincent D'Onofrio"
+   ]
+  },
+  {
+   "id": "ntm-3hop-024",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Nicholas Ray"
+   ],
+   "gold": [
+    "Bill Kerby",
+    "Bo Goldman",
+    "Claude Sautet",
+    "Ernest Thompson",
+    "Howard Koch",
+    "Irving Ravetch",
+    "Jarmo Lampela",
+    "Jean Renoir",
+    "John Byrum",
+    "Julian Barry",
+    "Lewis John Carlino",
+    "Lindy Laub",
+    "Marshall Brickman",
+    "Neal Jimenez",
+    "Robert Dillon",
+    "Robert Kaufman",
+    "Rumer Godden",
+    "William Dale Jennings",
+    "William Faulkner"
+   ]
+  },
+  {
+   "id": "ntm-3hop-025",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "James Mangold",
+    "John Sayles"
+   ],
+   "gold": [
+    "Rob Schneider",
+    "Tom Brady"
+   ]
+  },
+  {
+   "id": "ntm-3hop-026",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Alan Bates",
+    "Alec Baldwin",
+    "Andrew McCarthy",
+    "Angela Lansbury",
+    "Armand Assante",
+    "Ava Gardner",
+    "Barbara Carrera",
+    "Barbara Steele",
+    "Ben Affleck",
+    "Bob Balaban",
+    "Bruce Dern",
+    "Burt Lancaster",
+    "Darren McGavin",
+    "David Thewlis",
+    "Deborah Kerr",
+    "Dina Merrill",
+    "Don Johnson",
+    "Donald Sutherland",
+    "Edward Andrews",
+    "Eva Marie Saint",
+    "Fairuza Balk",
+    "Fernando Rey",
+    "Frank Sinatra",
+    "Fredric March",
+    "Gene Hackman",
+    "Gregory Peck",
+    "Ivo Garrani",
+    "James Garner",
+    "Janet Leigh",
+    "Jean Reno",
+    "John Richardson",
+    "Kirk Douglas",
+    "Laurence Harvey",
+    "Marlon Brando",
+    "Marthe Keller",
+    "Michael Caine",
+    "Michael Gambon",
+    "Michael York",
+    "Natascha McElhone",
+    "Nigel Davenport",
+    "Penelope Ann Miller",
+    "Richard Harris",
+    "Robert De Niro",
+    "Robert Foxworth",
+    "Robert Ryan",
+    "Robert Shaw",
+    "Rock Hudson",
+    "Roy Scheider",
+    "Scott Glenn",
+    "Sharon Stone",
+    "Stellan Skarsgård",
+    "Talia Shire",
+    "Thelma Ritter",
+    "Tuesday Weld",
+    "Val Kilmer",
+    "Valeria Golino",
+    "Vanity",
+    "Warren Beatty",
+    "William Forsythe",
+    "Yves Montand"
+   ]
+  },
+  {
+   "id": "ntm-3hop-027",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.5,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English",
+    "Spanish"
+   ],
+   "gold": [
+    "English",
+    "French"
+   ]
+  },
+  {
+   "id": "ntm-3hop-028",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.3333333333333333,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Drama",
+    "Musical"
+   ],
+   "gold": [
+    "Comedy",
+    "Romance",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "ntm-3hop-029",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Michael Mann"
+   ],
+   "gold": [
+    "Billy Wilder",
+    "Bob Rafelson",
+    "Douglas Sirk",
+    "Edwin L. Marin",
+    "Ernst Lubitsch",
+    "Fritz Lang",
+    "George Cukor",
+    "Gillian Armstrong",
+    "H. Bruce Humberstone",
+    "James Cruze",
+    "James Whale",
+    "Jean Renoir",
+    "Lloyd Bacon",
+    "Max Ophüls",
+    "Mervyn LeRoy",
+    "Michael Curtiz",
+    "Neil Jordan",
+    "Norman Taurog",
+    "Norman Z. McLeod",
+    "Nunnally Johnson",
+    "Randall Wallace",
+    "Raoul Walsh",
+    "Rowland V. Lee",
+    "Roy Rowland",
+    "Stephen Roberts",
+    "Steve Sekely",
+    "Ted Tetzlaff",
+    "Vincente Minnelli",
+    "William A. Seiter"
+   ]
+  },
+  {
+   "id": "ntm-3hop-030",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 8,
+   "n_hallucinated": 5,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020"
+   ],
+   "gold": [
+    "2009"
+   ]
+  },
+  {
+   "id": "ntm-3hop-031",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.3333333333333333,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "French",
+    "Spanish"
+   ],
+   "gold": [
+    "German",
+    "Lao",
+    "Spanish",
+    "Tibetan"
+   ]
+  },
+  {
+   "id": "ntm-3hop-032",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 10,
+   "n_hallucinated": 0,
+   "n_unsupported": 5,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Barbra Streisand",
+    "Dustin Hoffman",
+    "Elizabeth Taylor",
+    "Gene Hackman",
+    "George C. Scott",
+    "James Caan",
+    "Marilyn Monroe",
+    "Paul Newman",
+    "Robert De Niro",
+    "Robert Redford"
+   ],
+   "gold": [
+    "Alain Delon",
+    "Alberto Sordi",
+    "Aldo Fabrizi",
+    "Anthony Quinn",
+    "Brigitte Bardot",
+    "Broderick Crawford",
+    "Brunella Bovo",
+    "Carla Del Poggio",
+    "Federico Fellini",
+    "Franco Fabrizi",
+    "Franco Interlenghi",
+    "Gianfranco Bellini",
+    "Giulietta Masina",
+    "Jane Fonda",
+    "John McMartin",
+    "Leopoldo Trieste",
+    "Marcello Mastroianni",
+    "Mario Pisu",
+    "Peppino De Filippo",
+    "Ricardo Montalban",
+    "Richard Basehart",
+    "Sandra Milo",
+    "Shirley MacLaine",
+    "Terence Stamp",
+    "Valentina Cortese"
+   ]
+  },
+  {
+   "id": "ntm-3hop-033",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.8,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English",
+    "French",
+    "German"
+   ],
+   "gold": [
+    "English",
+    "French"
+   ]
+  },
+  {
+   "id": "ntm-3hop-034",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English",
+    "French",
+    "Spanish"
+   ],
+   "gold": [
+    "Romanian"
+   ]
+  },
+  {
+   "id": "ntm-3hop-035",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 8,
+   "n_hallucinated": 2,
+   "n_unsupported": 4,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Common",
+    "J. K. Simmons",
+    "James Badge Dale",
+    "Kathryn Bigelow",
+    "Leland Orser",
+    "Linda Cardellini",
+    "Michael C. Hall",
+    "Mädchen Amick"
+   ],
+   "gold": [
+    "Bruce Campbell",
+    "Buddy Van Horn",
+    "Chandler Tuttle",
+    "Daniel Petrie",
+    "Don Coscarelli",
+    "Ira Sachs",
+    "Isabel Coixet",
+    "Josh Becker",
+    "Larry Fessenden",
+    "Mel Damski",
+    "Piers Haggard",
+    "Robby Henson",
+    "Sam Kadi",
+    "Sam Raimi",
+    "Scott Hicks",
+    "Stephen Kay",
+    "Todd Haynes",
+    "Will Gluck",
+    "William Lustig"
+   ]
+  },
+  {
+   "id": "ntm-3hop-036",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Arthur Laurents",
+    "George S. Kaufman",
+    "Samuel Goldwyn"
+   ],
+   "gold": [
+    "Arthur Sheekman",
+    "Billy Wilder",
+    "Charles Brackett",
+    "Charles O'Neal",
+    "Clifford Odets",
+    "David R. Schwartz",
+    "Dennis Potter",
+    "Don Hartman",
+    "Donald Ogden Stewart",
+    "Dudley Nichols",
+    "Edmund Beloin",
+    "Frank Butler",
+    "Fritz Rotter",
+    "George Seaton",
+    "Harry Hervey",
+    "Henry Ephron",
+    "Howard Lindsay",
+    "Irving Berlin",
+    "Jack Rose",
+    "James A. Michener",
+    "Jo Swerling",
+    "John Patrick",
+    "Joshua Logan",
+    "Katherine Leslie Moore",
+    "Lamar Trotti",
+    "Leo McCarey",
+    "Liam O'Brien",
+    "M. Coates Webster",
+    "Melvin Frank",
+    "Norman Panama",
+    "Philip Barry",
+    "Phoebe Ephron",
+    "Robert Riskin",
+    "Russel Crouse",
+    "Sy Bartlett",
+    "Vera Caspary"
+   ]
+  },
+  {
+   "id": "ntm-3hop-037",
+   "hop": 3,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "English"
+   ],
+   "gold": [
+    "English"
+   ]
+  },
+  {
+   "id": "ntm-3hop-038",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Fried Green Tomatoes",
+    "The Big Lebowski",
+    "The Wolf of Wall Street"
+   ],
+   "gold": [
+    "1967",
+    "1972",
+    "1973",
+    "1976",
+    "1977",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2005",
+    "2009",
+    "2010"
+   ]
+  },
+  {
+   "id": "ntm-3hop-039",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "gold": [
+    "Adventure"
+   ]
+  },
+  {
+   "id": "ntm-3hop-040",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.46153846153846156,
+   "n_pred": 4,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "gold": [
+    "Adventure",
+    "Biography",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Thriller",
+    "War"
+   ]
+  },
+  {
+   "id": "ntm-3hop-041",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.5,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Drama",
+    "Romance"
+   ],
+   "gold": [
+    "Adventure",
+    "Drama",
+    "Musical",
+    "Romance",
+    "War",
+    "Western"
+   ]
+  },
+  {
+   "id": "ntm-3hop-042",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.33333333333333337,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Drama",
+    "Musical"
+   ],
+   "gold": [
+    "Adventure",
+    "Biography",
+    "Comedy",
+    "Crime",
+    "Drama",
+    "Family",
+    "Horror",
+    "Musical",
+    "Romance",
+    "War"
+   ]
+  },
+  {
+   "id": "ntm-3hop-043",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "Alex Kurtzman",
+    "Marc Webb",
+    "Michael Bay",
+    "Roger Vadim"
+   ]
+  },
+  {
+   "id": "ntm-3hop-044",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.3333333333333333,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Drama",
+    "Thriller"
+   ],
+   "gold": [
+    "Adventure",
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "ntm-3hop-045",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.125,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "1936"
+   ],
+   "gold": [
+    "1931",
+    "1932",
+    "1933",
+    "1934",
+    "1936",
+    "1937",
+    "1941",
+    "1944",
+    "1947",
+    "1949",
+    "1950",
+    "1951",
+    "1953",
+    "1954",
+    "1959"
+   ]
+  },
+  {
+   "id": "ntm-3hop-046",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "The Green Berets",
+    "The Lost Battalion",
+    "The Patriot"
+   ],
+   "gold": [
+    "War"
+   ]
+  },
+  {
+   "id": "ntm-3hop-047",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 0,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 1,
+   "pred": [],
+   "gold": [
+    "1951",
+    "1967",
+    "1988",
+    "1990",
+    "1991",
+    "1993",
+    "1994",
+    "1995",
+    "1999",
+    "2000",
+    "2001",
+    "2003",
+    "2013"
+   ]
+  },
+  {
+   "id": "ntm-3hop-048",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Gold (film)"
+   ],
+   "gold": [
+    "Andrew V. McLaglen",
+    "Basil Dearden",
+    "Bill Condon",
+    "Bryan Forbes",
+    "Cary Fukunaga",
+    "Curtis Bernhardt",
+    "Daniel Petrie",
+    "Daryl Duke",
+    "Delbert Mann",
+    "Don Taylor",
+    "Egidio Coccimiglio",
+    "Franco Zeffirelli",
+    "Guy Hamilton",
+    "Hal Needham",
+    "Jack Lee",
+    "Jeannot Szwarc",
+    "Joe Dante",
+    "John Glen",
+    "Lewis Gilbert",
+    "Mike Newell",
+    "Nick Murphy",
+    "Richard Fleischer",
+    "Robert Stevenson",
+    "Steven Paul",
+    "Sydney Pollack",
+    "Vladimir Grammatikov",
+    "William Friedkin"
+   ]
+  },
+  {
+   "id": "ntm-3hop-049",
+   "hop": 3,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "gold": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "ntm-3hop-050",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "DreamWorks"
+   ],
+   "gold": [
+    "Alex Proyas",
+    "Ang Lee",
+    "Antonia Bird",
+    "Brian Helgeland",
+    "Christian Duguay",
+    "Christian Marquand",
+    "Christopher Nolan",
+    "Chuck Russell",
+    "David Koepp",
+    "Dean Semler",
+    "Eric Valette",
+    "George Isaac",
+    "Gil Junger",
+    "Gregor Jordan",
+    "J.C. Chandor",
+    "Jack Gold",
+    "John V. Soto",
+    "Jon Amiel",
+    "Lasse Hallström",
+    "Marcus Warren",
+    "Marshall Herskovitz",
+    "Michael Lehmann",
+    "Monte Hellman",
+    "Neil Armfield",
+    "Nick Murphy",
+    "Paul McGuigan",
+    "Richard Loncraine",
+    "Roger Avary",
+    "Roland Emmerich",
+    "Scott Stewart",
+    "Sheldon Lettich",
+    "Takashi Miike",
+    "Thaddeus O'Sullivan",
+    "Tony Richardson",
+    "Wally Pfister",
+    "William Dieterle"
+   ]
+  },
+  {
+   "id": "ntm-3hop-051",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "1978-10-25"
+   ],
+   "gold": [
+    "1931",
+    "1934",
+    "1960",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1979",
+    "1980",
+    "1981",
+    "1983",
+    "1984",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1991",
+    "1992",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1999",
+    "2000",
+    "2001",
+    "2003",
+    "2004",
+    "2005",
+    "2008",
+    "2009",
+    "2010",
+    "2011"
+   ]
+  },
+  {
+   "id": "ntm-3hop-052",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.024691358024691357,
+   "n_pred": 3,
+   "n_hallucinated": 1,
+   "n_unsupported": 0,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Martin Scorsese",
+    "Quentin Tarantino",
+    "Stephen Spielberg"
+   ],
+   "gold": [
+    "Alan Parker",
+    "Andrew Adamson",
+    "Barry Levinson",
+    "Bernardo Bertolucci",
+    "Betty Thomas",
+    "Bill Condon",
+    "Brett Ratner",
+    "Brian De Palma",
+    "Brian Robbins",
+    "Conrad Vernon",
+    "Cédric Kahn",
+    "David Grovic",
+    "David O. Russell",
+    "Eddie Murphy",
+    "Elia Kazan",
+    "Ethan Maniquis",
+    "Ettore Scola",
+    "Frank Oz",
+    "Gary McKendry",
+    "Gary Trousdale",
+    "Giuseppe Tornatore",
+    "Harold Ramis",
+    "Irwin Winkler",
+    "J. Lee Thompson",
+    "James Mangold",
+    "Jay Roach",
+    "Jerry Lewis",
+    "Jerry Zaks",
+    "Joel Schumacher",
+    "John Curran",
+    "John D. Hancock",
+    "John Frankenheimer",
+    "John Landis",
+    "John McNaughton",
+    "John Polson",
+    "Johnnie To",
+    "Jon Avnet",
+    "Jon Turteltaub",
+    "Jonathan Lynn",
+    "Jules Dassin",
+    "Justin Zackham",
+    "Kelly Asbury",
+    "Kenneth Branagh",
+    "Kirk Jones",
+    "Luc Besson",
+    "Mark Steven Johnson",
+    "Martin Brest",
+    "Martin Scorsese",
+    "Michael Cimino",
+    "Michael Curtiz",
+    "Michael Mann",
+    "Michael Radford",
+    "Michael Ritchie",
+    "Neil Burger",
+    "Neil Jordan",
+    "Paul Morrissey",
+    "Paul Weitz",
+    "Penny Marshall",
+    "Peter Segal",
+    "Reginald Hudlin",
+    "Rob Minkoff",
+    "Robert De Niro",
+    "Robert Rodriguez",
+    "Rodrigo Cortés",
+    "Roland Joffé",
+    "Ron Howard",
+    "Ron Underwood",
+    "Sergio Leone",
+    "Stephen Herek",
+    "Steve Carr",
+    "Ted Demme",
+    "Terry Gilliam",
+    "Thomas Carter",
+    "Tony Scott",
+    "Ulu Grosbard",
+    "Vicky Jenson",
+    "Walter Hill",
+    "Wes Craven"
+   ]
+  },
+  {
+   "id": "ntm-3hop-053",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.24000000000000002,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "1998",
+    "2001",
+    "2002"
+   ],
+   "gold": [
+    "1971",
+    "1992",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014"
+   ]
+  },
+  {
+   "id": "ntm-3hop-054",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "John C. Reilly",
+    "Paul Giamatti",
+    "Steve Buscemi"
+   ],
+   "gold": [
+    "Charlie Stratton",
+    "Johnny Kevorkian",
+    "Renny Harlin",
+    "Richard Gray"
+   ]
+  },
+  {
+   "id": "ntm-3hop-055",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.5714285714285715,
+   "n_pred": 10,
+   "n_hallucinated": 0,
+   "n_unsupported": 3,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "Arabic",
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Mandarin",
+    "Portuguese",
+    "Spanish"
+   ],
+   "gold": [
+    "English",
+    "French",
+    "German",
+    "Korean"
+   ]
+  },
+  {
+   "id": "ntm-3hop-056",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 2,
+   "n_hallucinated": 1,
+   "n_unsupported": 1,
+   "hallucinated_q": 1,
+   "empty": 0,
+   "pred": [
+    "The Faculty",
+    "The Faculty (2009)"
+   ],
+   "gold": [
+    "Horror"
+   ]
+  },
+  {
+   "id": "ntm-3hop-057",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 3,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Christopher Nolan",
+    "Frank Darabont",
+    "Tommy Lee Wallace"
+   ],
+   "gold": [
+    "Aaron Kim Johnston",
+    "Akiva Goldsman",
+    "Alain Boublil",
+    "Anders Bodelsen",
+    "Andrew Anastasios",
+    "Andrew Knight",
+    "Ari Handel",
+    "Armitage Trail",
+    "Atom Egoyan",
+    "Augusto Caminito",
+    "Billy Ray",
+    "Bo Goldman",
+    "Boris Pasternak",
+    "Brian Helgeland",
+    "Brian Tucker",
+    "Budd Schulberg",
+    "Cecil Lewis",
+    "Charles McKeown",
+    "Clare Peploe",
+    "Claude Lelouch",
+    "Curtis Hanson",
+    "Darren Aronofsky",
+    "David Auburn",
+    "David France",
+    "David Ignatius",
+    "David Koepp",
+    "David Mamet",
+    "David Roach",
+    "Dino Risi",
+    "Douglas Fairbanks",
+    "Edwin Torres",
+    "Eli Roth",
+    "Elyne Mitchell",
+    "Eric Bernt",
+    "Erich Maria Remarque",
+    "Erik Skjoldbjærg",
+    "Ernest Lehman",
+    "Francis Ford Coppola",
+    "Franco Zeffirelli",
+    "Fred Cavayé",
+    "Gavin Lambert",
+    "Geoffrey Wright",
+    "Gerald Walker",
+    "Giovanni Arpino",
+    "Grigori Kozintsev",
+    "Guillaume Lemans",
+    "Herbert Kretzmer",
+    "Howard Barker",
+    "Howard Lindsay",
+    "Ira Lewis",
+    "Israel Horovitz",
+    "James Ellroy",
+    "James Hadley Chase",
+    "James Mills",
+    "Jay Parini",
+    "Jean Giono",
+    "Joan Didion",
+    "Jocelyn Moorhouse",
+    "John Buell",
+    "John Gregory Dunne",
+    "John Huston",
+    "John Tatoulis",
+    "Jon Stephens",
+    "Joseph D. Pistone",
+    "Kenneth Branagh",
+    "Louis L'Amour",
+    "Luigi Cozzi",
+    "Mario Puzo",
+    "Matthew Michael Carnahan",
+    "Michael Almereyda",
+    "Michael Hoffman",
+    "Michael Mann",
+    "Michael Radford",
+    "Michael Schroeder",
+    "Michael Wadleigh",
+    "Michel Audiard",
+    "Mick Molloy",
+    "Nat Wachsberger",
+    "Nikolaj Frobenius",
+    "Norman Wexler",
+    "Oliver Stone",
+    "Pamela Pettler",
+    "Patrick Lussier",
+    "Paul Attanasio",
+    "Paul Fierlinger",
+    "Paul Haggis",
+    "Paul Morrissey",
+    "Peter Maas",
+    "Peter Mayle",
+    "RZA",
+    "Raymond Bernard",
+    "Rebecca Miller",
+    "René Barjavel",
+    "René Hardy",
+    "Richard Matheson",
+    "Richard Price",
+    "Richard Woodley",
+    "Robert Baer",
+    "Robert Cormier",
+    "Robert Dillon",
+    "Robert Littell",
+    "Robert Mundi",
+    "Rudyard Kipling",
+    "Ruggero Maccari",
+    "Russel Crouse",
+    "Russell Gewirtz",
+    "Sandra Fierlinger",
+    "Shane Acker",
+    "Simon Moore",
+    "Stephen Gaghan",
+    "Steve Tesich",
+    "Steven Zaillian",
+    "Sylvia Nasar",
+    "Terrence Malick",
+    "Terrence McNally",
+    "Terry Gilliam",
+    "Thomas Hargrove",
+    "Thomas Michael Donnelly",
+    "Tony Gilroy",
+    "Tony Richardson",
+    "Victor Hugo",
+    "Waldo Salt",
+    "Warwick Ross",
+    "Whitley Strieber",
+    "William Brookfield",
+    "William Friedkin",
+    "William Marchant",
+    "William Monahan",
+    "William Nicholson",
+    "William Prochnau",
+    "William Shakespeare"
+   ]
+  },
+  {
+   "id": "ntm-3hop-058",
+   "hop": 3,
+   "exact": 0,
+   "f1": 0.0,
+   "n_pred": 1,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "John Huston"
+   ],
+   "gold": [
+    "Dalton Trumbo",
+    "David Miller",
+    "Edward Dmytryk",
+    "John Berry",
+    "Joseph H. Lewis",
+    "Joseph Losey",
+    "Joseph Zito",
+    "Mervyn LeRoy",
+    "Otto Preminger",
+    "Robert Aldrich",
+    "Stanley Kubrick",
+    "Victor Fleming",
+    "Wesley Ruggles",
+    "William A. Graham",
+    "William Wyler"
+   ]
+  },
+  {
+   "id": "ntm-3hop-059",
+   "hop": 3,
+   "exact": 1,
+   "f1": 1.0,
+   "n_pred": 2,
+   "n_hallucinated": 0,
+   "n_unsupported": 0,
+   "hallucinated_q": 0,
+   "empty": 0,
+   "pred": [
+    "Comedy",
+    "Drama"
+   ],
+   "gold": [
+    "Comedy",
+    "Drama"
+   ]
+  }
+ ]
+}
