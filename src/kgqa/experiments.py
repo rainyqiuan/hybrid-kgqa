@@ -28,6 +28,8 @@ def aggregate(records: list[dict], **extra) -> dict:
     conf = np.array([r["confidence"] for r in records], dtype=float)
     answered = abst == 0
     sel_acc = float(full[answered].mean()) if answered.any() else None
+    cands = [r["candidates_evaluated"] for r in records if r.get("candidates_evaluated") is not None]
+    lats = [r["timing_ms"] for r in records if r.get("timing_ms") is not None]
     out = {
         "n": n,
         "full_recall": round(float(full.mean()), 4),
@@ -39,8 +41,8 @@ def aggregate(records: list[dict], **extra) -> dict:
         "avg_conf": round(float(conf.mean()), 4),
         "ece": round(expected_calibration_error(conf, full), 4),
         "brier": round(brier_score(conf, full), 4),
-        "avg_candidates": round(float(np.mean([r.get("candidates_evaluated", 0) for r in records])), 1),
-        "avg_latency_ms": round(float(np.mean([r.get("timing_ms", 0.0) for r in records])), 2),
+        "avg_candidates": round(float(np.mean(cands)), 1) if cands else None,
+        "avg_latency_ms": round(float(np.mean(lats)), 2) if lats else None,
     }
     out.update(extra)
     return out
@@ -52,33 +54,45 @@ def evaluate(system: HybridQASystem, rows: list[dict], method: str = "hybrid", *
 
 def run_reference_methods(system: HybridQASystem, rows: list[dict]) -> dict[str, list[dict]]:
     """Search-free / fixed-heuristic baselines that bypass the learned reranker."""
-    out = {"embedding_exhaustive": [], "knn_contrast": [], "beam_prior": [], "exhaustive_prior": []}
+    out: dict[str, list[dict]] = {"embedding_exhaustive": [], "knn_contrast": [], "beam_prior": []}
     seq_cache = {h: [tuple(s) for s in exhaustive_sequences(h)] for h in [1, 2, 3]}
     for r in rows:
         hop = r["hop"]
         q, ent, gold = r["question"], r["entity"], set(r["answers"])
+        t_embed = time.perf_counter()
         emb = system.client.embed([q])[0]
+        embed_ms = (time.perf_counter() - t_embed) * 1000
         ctx = SearchContext(system.extractor, q, ent, hop, emb, memory=system.memory, llm_plan=None)
         # 1) pure embedding similarity over all sequences
+        t0 = time.perf_counter()
         seqs = seq_cache[hop]
         embs = np.stack([system.extractor.semantic_score(emb, s) for s in seqs])
         j = int(np.argmax(embs))
-        out["embedding_exhaustive"].append(_rec(r, seqs[j], system.kb.execute(ent, seqs[j]), gold, hop))
+        answers = system.kb.execute(ent, seqs[j])
+        t_ms = embed_ms + (time.perf_counter() - t0) * 1000
+        out["embedding_exhaustive"].append(_rec(r, seqs[j], answers, gold, hop, timing_ms=t_ms))
         # 2) contrastive retrieval only
+        t0 = time.perf_counter()
         scores = []
         for s in seqs:
             rc, rn = system.memory.retrieve(hop, emb, s)
             scores.append(rc + 0.05 * rn)
         j = int(np.argmax(scores))
-        out["knn_contrast"].append(_rec(r, seqs[j], system.kb.execute(ent, seqs[j]), gold, hop))
+        answers = system.kb.execute(ent, seqs[j])
+        t_ms = embed_ms + (time.perf_counter() - t0) * 1000
+        out["knn_contrast"].append(_rec(r, seqs[j], answers, gold, hop, timing_ms=t_ms))
         # 3) classic beam search (width 4) ranked by the additive prior only
+        t0 = time.perf_counter()
         beam = search_beam(ctx, width=4)
         best = max(beam["candidates"], key=lambda s: ctx.prefix_score(s))
-        out["beam_prior"].append(_rec(r, tuple(best), system.kb.execute(ent, tuple(best)), gold, hop, cands=len(beam["candidates"])))
+        answers = system.kb.execute(ent, tuple(best))
+        t_ms = embed_ms + (time.perf_counter() - t0) * 1000
+        out["beam_prior"].append(_rec(r, tuple(best), answers, gold, hop,
+                                      cands=len(beam["candidates"]), timing_ms=t_ms))
     return out
 
 
-def _rec(r, seq, answers, gold, hop, cands=0) -> dict:
+def _rec(r, seq, answers, gold, hop, cands: int = 1, timing_ms: float = 0.0) -> dict:
     answers = set(answers)
     exact = 1 if (answers and answers == gold) else 0
     full_recall = 1 if (answers and gold <= answers) else 0
@@ -91,7 +105,7 @@ def _rec(r, seq, answers, gold, hop, cands=0) -> dict:
         "full_recall": full_recall, "f1": f1,
         "path_ok": 1 if tuple(seq) == tuple(r["gold_seq"]) else 0,
         "abstained": 0, "confidence": exact, "confidence_raw": exact,
-        "timing_ms": 0.0, "candidates_evaluated": cands or 1,
+        "timing_ms": round(float(timing_ms), 3), "candidates_evaluated": cands,
     }
 
 

@@ -114,6 +114,7 @@ def _knn_only(sysm, rows) -> list[dict]:
     recs = []
     for r in rows:
         hop = r["hop"]
+        t0 = time.perf_counter()
         emb = sysm.client.embed([r["question"]])[0]
         seqs = [tuple(s) for s in exhaustive_sequences(hop)]
         scores = []
@@ -121,7 +122,9 @@ def _knn_only(sysm, rows) -> list[dict]:
             rc, rn = sysm.memory.retrieve(hop, emb, s)
             scores.append(rc + 0.05 * rn)
         best = seqs[int(np.argmax(scores))]
-        recs.append(_rec(r, best, sysm.kb.execute(r["entity"], best), set(r["answers"]), hop))
+        answers = sysm.kb.execute(r["entity"], best)
+        t_ms = (time.perf_counter() - t0) * 1000
+        recs.append(_rec(r, best, answers, set(r["answers"]), hop, timing_ms=t_ms))
     return recs
 
 

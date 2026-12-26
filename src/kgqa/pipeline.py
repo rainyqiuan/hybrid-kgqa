@@ -32,6 +32,16 @@ DISABLED_SETS = {
 }
 
 
+
+def _candidate_count(result: dict) -> int:
+    """Number of distinct candidate paths produced by the selected search module."""
+    stats = (result.get("search") or {}).get("stats") or {}
+    for key in ("total_unique", "terminal_evaluations", "distinct_leaves", "evaluated_sequences"):
+        if stats.get(key) is not None:
+            return int(stats[key])
+    return 0
+
+
 class HybridQASystem:
     def __init__(self, data_dir: str | Path | None = None, k_memory: int = 64,
                  use_llm: bool = True, disabled_features: Sequence[str] | None = None,
@@ -444,7 +454,6 @@ class HybridQASystem:
             "pred_seq": r.get("pred_seq"), "gold_seq": row["gold_seq"],
             "pred": sorted(pred), "gold": sorted(gold),
             "timing_ms": r.get("timing_ms", {}).get("total", 0.0),
-            "candidates_evaluated": r.get("search", {}).get("stats", {}).get("total_unique",
-                                  r.get("search", {}).get("stats", {}).get("terminal_evaluations", 0)),
+            "candidates_evaluated": _candidate_count(r),
             "error": r.get("error"),
         }
